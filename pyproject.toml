@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adpass2aes"
+version = "1.0.0"
+description = "Convert an AD password to AES keys"
+requires-python = ">=3.8"
+dependencies = ["impacket"]
+
+[project.scripts]
+adpass2aes = "adpass2aes.main:main"
