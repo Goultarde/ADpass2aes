@@ -25,7 +25,7 @@ adpass2aes -r <REALM> -u <USERNAME> -p <PASSWORD>
 ### Example
 
 ```bash
-adpass2aes -r DOMAIN.LOCAL -u administrator -p 'P@ssw0rd!'
+adpass2aes -r "$DOMAIN" -u "$USER" -p "$PASSWORD"
 ```
 
 ```
