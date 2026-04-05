@@ -5,7 +5,7 @@ Convert an Active Directory password to AES128/AES256 Kerberos keys using impack
 ## Installation
 
 ```bash
-pipx install https://github.com/Goultarde/ADpass2aes
+pipx install git+https://github.com/Goultarde/ADpass2aes
 ```
 
 ## Usage
