@@ -1,17 +1,17 @@
-# ADpass2aes
+# ADcreds2keys
 
-Convert an Active Directory password to AES128/AES256 Kerberos keys using impacket's string-to-key derivation.
+Convert an Active Directory password to Kerberos long-term keys (RC4, AES128, AES256, DES) using impacket's string-to-key derivation.
 
 ## Installation
 
 ```bash
-pipx install git+https://github.com/Goultarde/ADpass2aes
+pipx install git+https://github.com/Goultarde/ADcreds2keys
 ```
 
 ## Usage
 
 ```bash
-adpass2aes -r <REALM> -u <USERNAME> -p <PASSWORD>
+adcreds2keys -r <REALM> -u <USERNAME> -p <PASSWORD>
 ```
 
 ### Arguments
@@ -25,14 +25,18 @@ adpass2aes -r <REALM> -u <USERNAME> -p <PASSWORD>
 ### Example
 
 ```bash
-adpass2aes -r "$DOMAIN" -u "$USER" -p "$PASSWORD"
+adcreds2keys -r "$DOMAIN" -u "$USER" -p "$PASSWORD"
 ```
 
 ```
-[*] Salt: DOMAIN.LOCALadministrator
-
-[+] AES256: 3b5f6e...
-[+] AES128: 9a2c1d...
+[*] Input password             : Password123!
+[*] Input username             : administrator
+[*] Input domain               : DOMAIN.LOCAL
+[*] Salt                       : DOMAIN.LOCALadministrator
+[*]       rc4_hmac             : ...
+[*]       aes128_cts_hmac_sha1 : ...
+[*]       aes256_cts_hmac_sha1 : ...
+[*]       des_cbc_md5          : ...
 ```
 
 ## Requirements

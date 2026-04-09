@@ -3,11 +3,11 @@ requires = ["setuptools>=42", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "adpass2aes"
+name = "adcreds2keys"
 version = "1.0.0"
-description = "Convert an AD password to AES keys"
+description = "Convert AD credentials to Kerberos long-term keys"
 requires-python = ">=3.8"
 dependencies = ["impacket"]
 
 [project.scripts]
-adpass2aes = "adpass2aes.main:main"
+adcreds2keys = "adcreds2keys.main:main"
